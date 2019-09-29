@@ -4,7 +4,7 @@ The overall Quoridor system acts as containment for all the classes, hence allow
 
 To start off, each game has one board, therefore linking the `Game` class to the `Board` class on a 1 to 1 relation. A game also contains two to four players. Hence, the `Game` class is connected to the `Player` class, referencing which players are currently playing. In addition, we added another association between the `Game` and `Player` to set one of the current players as the winner. These players are identified by their username. A player can either create a new username or choose an existing one from previous games. Thus linking the `Player` class to the `Username` class.
 
-Additionally, the `Game` class contains a list of all the `Move` instances that were made within the allotted time. It also contains an enum that will indicate the result of the game whether each user lost, drew or won.
+Additionally, the `Game` class contains a list of all the `Move` instances that were made within the allotted time.
 
 The `Move` class are records of in-game actions, it is associated to the `Position` class in order to record the new position of the specific `GamePiece`. Subclass `PawnMove` accounts for movement of a singular `Pawn` instance, `PawnMove` is additionally linked to `Position` in order to record the start position (which a wall does not have). The second subclass `WallPlacement` is in charge of placing a `Wall` onto the game `Board`, and picking it up (undo Wall).
 	
