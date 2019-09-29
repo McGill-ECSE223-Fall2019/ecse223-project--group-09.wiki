@@ -2,7 +2,7 @@
 
 The overall Quoridor system acts as containment for all the classes, hence allowing us to store all past games and access them.
 
-To start off, each game has one board, therefore linking the `Game` class to the `Board` class on a 1 to 1 relation. A game also contains two to four players. Hence, the `Game` class is connected to the `Player` class, referencing which players are currently playing. These players are identified by their username. A player can either create a new username or choose an existing one from previous games. Thus linking the `Player` class to the `Username` class.
+To start off, each game has one board, therefore linking the `Game` class to the `Board` class on a 1 to 1 relation. A game also contains two to four players. Hence, the `Game` class is connected to the `Player` class, referencing which players are currently playing. In addition, we added another association between the `Game` and `Player` to set one of the current players as the winner. These players are identified by their username. A player can either create a new username or choose an existing one from previous games. Thus linking the `Player` class to the `Username` class.
 
 Additionally, the `Game` class contains a list of all the `Move` instances that were made within the allotted time. It also contains an enum that will indicate the result of the game whether each user lost, drew or won.
 
