@@ -12,4 +12,4 @@ The `Board` class regulates the `PawnMove` and `WallPlacement` classes, in order
 
 `GamePiece` is a class that regroups all game pieces present on the board. Being an abstract class, only its subclasses `Wall` or `Pawn` can be instantiated.
 
-(![UML Diagram](https://user-images.githubusercontent.com/43153132/65825939-007b0e80-e24b-11e9-985b-0ea488852595.jpg)
+![UML Diagram](https://user-images.githubusercontent.com/43153132/65825939-007b0e80-e24b-11e9-985b-0ea488852595.jpg)
