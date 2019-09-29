@@ -1,4 +1,4 @@
-![](![UML Diagram](https://user-images.githubusercontent.com/43153132/65825939-007b0e80-e24b-11e9-985b-0ea488852595.jpg))### ECSE223_GROUP9_Deliverable1
+### ECSE223_GROUP9_Deliverable1
 
 The overall Quoridor system acts as containment for all the classes, hence allowing us to store all past games and access them.
 
@@ -11,3 +11,5 @@ The `Move` class are records of in-game actions, it is associated to the `Positi
 The `Board` class regulates the `PawnMove` and `WallPlacement` classes, in order to prevent the players from making illegal moves; hence, it is associated with the `GamePiece` class, to know the position of the pieces currently on the board. 
 
 `GamePiece` is a class that regroups all game pieces present on the board. Being an abstract class, only its subclasses `Wall` or `Pawn` can be instantiated.
+
+(![UML Diagram](https://user-images.githubusercontent.com/43153132/65825939-007b0e80-e24b-11e9-985b-0ea488852595.jpg)
