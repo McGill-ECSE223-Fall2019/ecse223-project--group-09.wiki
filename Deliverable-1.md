@@ -1,4 +1,4 @@
-### Deliverable 1
+### ECSE223_GROUP9_Deliverable1
 
 The overall Quoridor system acts as containment for all the classes, hence allowing us to store all past games and access them.
 
