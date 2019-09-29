@@ -1,4 +1,11 @@
-### ECSE223_GROUP9_Deliverable1
+### ECSE223_FALL2019_GROUP9_Deliverable1
+
+Group members : 
+Barry Chen
+Mohamed Mohamed 
+Ada Andrei 
+Paul Teng
+Alixe Delabrousse
 
 The overall Quoridor system acts as containment for all the classes, hence allowing us to store all past games and access them.
 
