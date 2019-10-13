@@ -1,4 +1,6 @@
 ## Quoridor GUI Description
+![](https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-09/blob/development/photos_for_documentation/title_screen.png)
+This is the title screen.
 ![](https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-09/blob/development/photos_for_documentation/GUI1.png)
 This is the "game set up" page. The user can provide or create a new username, as well as setting a time that will be enforced for both players. 
 ![](https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-09/blob/development/photos_for_documentation/GUI2.png)
