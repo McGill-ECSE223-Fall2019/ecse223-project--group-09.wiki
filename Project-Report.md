@@ -66,6 +66,27 @@
 
 **Purpose:** Map the Gherkin scenarios, write JavaDoc for methods ValidatePosition and SwitchCurrentPlayer
 
+### Meeting #7
+**Date:** October 27, 2019
+
+**Time:** 1:30 pm - 9:00 pm
+
+**Location:** Lorne M Trottier Building 5th Floor Group Study Area
+
+**Attendance:** Ada Andrei, Barry Chen, Alixe Delabrousse, Mohamed Mohamed, Paul Teng
+
+**Purpose:** Discussion and planning for deliverable 3.
+
+### Meeting #6
+**Date:** November 2, 2019
+
+**Time:** 4:30 pm - 1:00 am
+
+**Location:** Lorne M Trottier Building room 5107
+
+**Attendance:** Ada Andrei, Barry Chen, Alixe Delabrousse, Mohamed Mohamed, Paul Teng
+
+**Purpose:** Group implementation for controller, view and cucumber step definitions.
 ## Individual Efforts
 
 ### Deliverable 1
@@ -86,3 +107,12 @@
 |Alixe Delabrousse        |22 hours|Specification, Javadoc documentation, and Gherkin scenarios mapping for GrabWall, MoveWall, SwitchCurrentPlayer methods; UI mockup design.|
 |Mohamed Mohamed (C)    |22 hours        |Specification, Javadoc documentation, and Gherkin scenarios mapping for RotateWall, DropWall, ValidatePosition methods|
 |Paul Teng |22 hours    |Specification, Javadoc documentation, and Gherkin scenarios mapping for SavePosition, LoadPosition, ValidatePosition methods; UI mockup design.|
+### Deliverable 3
+
+|Team Members|Total Hours|Responsibility         |
+|------------------|-----------|----------------------------|
+|Ada Andrei |25 hours      |QuoridorController methods, CucumberStepDef, View implementation|
+|Barry Chen        |25 hours|QuoridorController methods, CucumberStepDef, View implementation|
+|Alixe Delabrousse        |25 hours|QuoridorController methods, CucumberStepDef, View implementation|
+|Mohamed Mohamed (C)    |25 hours        |QuoridorController methods, CucumberStepDef, View implementation|
+|Paul Teng |25 hours    |QuoridorController methods, CucumberStepDef, View implementation|
