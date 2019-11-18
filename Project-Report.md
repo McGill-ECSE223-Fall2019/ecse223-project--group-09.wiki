@@ -129,6 +129,8 @@
 |Mohamed Mohamed (C)    |25 hours        |QuoridorController methods, CucumberStepDef, View implementation|
 |Paul Teng |25 hours    |QuoridorController methods, CucumberStepDef, View implementation|
 
+### Deliverable 4
+
 |Team Members|Total Hours|Responsibility         |
 |------------------|-----------|----------------------------|
 |Ada Andrei |14 hours      |State machine, controller method for pawn moves, CucumberStepDef|
