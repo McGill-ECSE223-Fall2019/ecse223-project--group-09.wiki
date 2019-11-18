@@ -89,6 +89,18 @@
 **Purpose:** Group implementation for controller, view and cucumber step definitions.
 ## Individual Efforts
 
+### Meeting #7
+**Date:** November 9, 2019
+
+**Time:** 1:30 pm - 6:00 pm
+
+**Location:** Lorne M Trottier Building 5th Floor Group Study Area
+
+**Attendance:** Ada Andrei, Barry Chen, Alixe Delabrousse, Mohamed Mohamed, Paul Teng
+
+**Purpose:** Discussion and planning for deliverable 4.
+## Individual Efforts
+
 ### Deliverable 1
 
 |Team Members|Total Hours|Responsibility         |
@@ -116,3 +128,11 @@
 |Alixe Delabrousse        |25 hours|QuoridorController methods, CucumberStepDef, View implementation|
 |Mohamed Mohamed (C)    |25 hours        |QuoridorController methods, CucumberStepDef, View implementation|
 |Paul Teng |25 hours    |QuoridorController methods, CucumberStepDef, View implementation|
+
+|Team Members|Total Hours|Responsibility         |
+|------------------|-----------|----------------------------|
+|Ada Andrei |14 hours      |State machine, controller method for pawn moves, CucumberStepDef|
+|Barry Chen        |14 hours|State machine, controller method for pawn jump, CucumberStepDef|
+|Alixe Delabrousse        |14 hours|State machine, controller method for pawn moves, CucumberStepDef|
+|Mohamed Mohamed (C)    |14 hours        |State machine, controller method for pawn jump, CucumberStepDef|
+|Paul Teng |14 hours    |State machine, controller method for pawn jump, CucumberStepDef|
